@@ -58,12 +58,8 @@ export default function About() {
             Nos Chiffres
           </h2>
 
-          <div className="grid md:grid-cols-4 gap-8">
-            <div className="text-center">
-              <div className="text-5xl font-bold text-green-600 mb-2">5K+</div>
-              <p className="text-gray-600 font-medium">Clients satisfaits</p>
-            </div>
-
+          <div className="grid md:grid-cols-3 gap-8">
+          
             <div className="text-center">
               <div className="text-5xl font-bold text-green-600 mb-2">100%</div>
               <p className="text-gray-600 font-medium">Produit naturel</p>
@@ -75,7 +71,7 @@ export default function About() {
             </div>
 
             <div className="text-center">
-              <div className="text-5xl font-bold text-green-600 mb-2">2024</div>
+              <div className="text-5xl font-bold text-green-600 mb-2">2026</div>
               <p className="text-gray-600 font-medium">Depuis l'origine</p>
             </div>
           </div>
